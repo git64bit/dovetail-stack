@@ -1,0 +1,12 @@
+//////////////////////////////////////////////////////////////////////
+// LibFile: indices.scad
+// Project: Dovetail Stack
+// FileGroup: Data Model
+// FileSummary: Named indexes for Dovetail Stack record vectors.
+//////////////////////////////////////////////////////////////////////
+
+// Project specification
+PR_NAME = 0;
+PR_KIND = 1;
+PR_STATUS = 2;
+PR_NOTES = 3;

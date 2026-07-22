@@ -1,0 +1,31 @@
+DOVETAIL STACK — BATCH 001
+
+Purpose
+-------
+Establish an independent OpenSCAD framework before printable geometry is introduced.
+
+Baseline
+--------
+NEW_REPOSITORY
+
+Included
+--------
+- Public data, lookup, validation, and reporting foundation.
+- Frame Laboratory Workbench.
+- Plug Laboratory Workbench.
+- Read-only Catalog Workbench stub.
+- Independent project registries and workbench routing.
+- Architecture, scope, provenance, and workflow documentation.
+- Contract tests for the framework.
+- Empty native geometry, path, and object destinations.
+
+Not included
+------------
+- Serpentine frame geometry.
+- Carrier-channel geometry.
+- Male or female dovetail plugs.
+- Assembly preview.
+
+Runtime dependencies
+--------------------
+None outside this repository. No Grid Stack or Polygon Stack file is included at runtime.
